@@ -189,4 +189,15 @@ public class GestionEmpleados
         return cad;
     }
 
+    public int getConta() 
+    {
+    return conta;
+    }
+
+    public Empleado obtenerPorPos(int pos) {
+    if (pos >= 0 && pos < conta) {
+        return arreglo[pos];
+    }
+    return null;
+}
 }

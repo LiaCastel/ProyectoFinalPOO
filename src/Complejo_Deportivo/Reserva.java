@@ -441,6 +441,23 @@ public class Reserva
     public int getContaHist() { 
         return contaHist; 
     }
+
+    public Empleado getRecepcionista() {
+        return recepcionista;
+    }
+
+    public void setRecepcionista(Empleado recepcionista) {
+        this.recepcionista = recepcionista;
+    }
+
+    public Empleado getEncargado() {
+        return encargado;
+    }
+
+    public void setEncargado(Empleado encargado) {
+        this.encargado = encargado;
+    }
+    
     
 
     public Jugador ObtenerParticipantePorPos(int pos) {
