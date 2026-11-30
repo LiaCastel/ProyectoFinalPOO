@@ -8,7 +8,7 @@ package Complejo_Deportivo;
  *
  * @author Usuario
  */
-public class Empleado 
+public class Empleado implements IAutenticable 
 {
     private String nombre, apellido, usuario, rol;
     private int DNI, contraseña;
@@ -22,6 +22,19 @@ public class Empleado
         this.contraseña = contraseña;
     }
 
+    @Override
+    public boolean autenticar(String usuario, String clave) 
+    {
+        if (this.usuario != null && clave != null) 
+        {
+            if (this.usuario.equals(usuario) && String.valueOf(this.contraseña).equals(clave)) 
+            {
+                return true;
+            }
+        }
+        return false;
+    }
+    
     public String VerInfo() {
         return "Nombre:" + nombre +
                 "\nApellido:" + apellido + 

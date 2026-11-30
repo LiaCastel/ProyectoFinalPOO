@@ -194,10 +194,24 @@ public class GestionEmpleados
     return conta;
     }
 
-    public Empleado obtenerPorPos(int pos) {
-    if (pos >= 0 && pos < conta) {
+    public Empleado obtenerPorPos(int pos) 
+    {
+    if (pos >= 0 && pos < conta) 
+        {
         return arreglo[pos];
-    }
+        }
     return null;
-}
+    }
+    
+    public Empleado autenticar(String usuario, String clave) 
+    {
+        for (int i = 0; i < conta; i++) 
+        {
+            if (arreglo[i].autenticar(usuario, clave)) 
+            {
+                return arreglo[i];
+            }
+        }
+        return null;
+    }
 }
